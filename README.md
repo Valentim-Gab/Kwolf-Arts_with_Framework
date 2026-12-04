@@ -82,7 +82,7 @@ Acesse http://localhost:8080/kwolf_arts.
 
 ## Autor
 
-**Gabriel Valentim Xavier de Arruda**, desenvolvedor Fullstack, especialista em Frontend.
+**Gabriel Valentim Xavier de Arruda**, desenvolvedor de software Full Stack e Tech Lead, com foco em Frontend.
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-valentim.software-8B6CF0?style=flat-square)](https://valentim.software)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-valentim--gab-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valentim-gab)
